@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+// Create an array of 5 students’ names and print it
+let students = ["Ali", "Ahmed", "Sara", "Usman", "Ayesha"];
+console.log(students);
+// Print the 3rd student from the array
+console.log(students[2]);
+// Add a new student at the end of the array and print it
+students.push("Bilal");
+console.log(students);
+// Remove the last student from the array and print it
+students.pop();
+console.log(students);
+// Add a new student at the beginning of the array and print it
+students.unshift("Hamza");
+console.log(students);
+// Remove the first student from the array and print it\
+students.shift();
+console.log(students);
+// Print the total number of students in the array
+console.log(students.length);
+// Find the index of a student named “Ahmed”
+console.log(students.indexOf("Ahmed"));
+// Check if the student “Sara” exists in the array
+console.log(students.includes("Sara"));
+// Copy the first 2 students using slice and print the new array
+let firstTwoStudents = students.slice(0, 2);
+console.log(firstTwoStudents);
+// Remove the 2nd student using splice and print the array
+students.splice(1, 1);
+console.log(students);
+
+
+
+
+    </script>
+    
+</body>
+</html>
